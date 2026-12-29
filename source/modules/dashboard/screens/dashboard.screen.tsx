@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-export default function Dasboard() {
+export default function DasboardScreen() {
   return (
     <View style={styles.container}>
       <Text>Welcome to fintrack-Manage your finances</Text>
